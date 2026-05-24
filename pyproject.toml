@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cass-v-for-codex"
+version = "0.1.0"
+description = "A small local CLI guard for coding-scope drift."
+requires-python = ">=3.10"
+readme = "README.md"
+
+[project.scripts]
+cass-v-codex = "cass_v_for_codex.cli:main"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]

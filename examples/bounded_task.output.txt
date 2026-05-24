@@ -1,0 +1,33 @@
+## Objective
+a tiny parser for TODO comments in Python files
+
+## Constraints
+- It must read one file path, print matching line numbers, and avoid external dependencies.
+- Do not add a database, server, or UI.
+- Include one basic test.
+
+## Current Scope
+- Primary work: a tiny parser for TODO comments in Python files
+- Build a tiny parser for TODO comments in Python files.
+
+## Local Scope Guard
+- File boundary: detected one file. Keep work inside the named local boundary.
+
+## Drift Risks
+- Overbuilding: prompt mentions database, server. Keep this subordinate to the objective.
+
+## Ambiguities
+- No major ambiguity detected from the prompt text.
+
+## Next Small Step
+Make the smallest inspectable change that proves: a tiny parser for TODO comments in Python files
+
+## Stop Conditions
+- Stop once the objective is demonstrably satisfied.
+- Stop before adding unrelated features, polish, frameworks, persistence, or service calls.
+- Stop if a required behavior or constraint cannot be inferred from the prompt.
+- Stop if work no longer directly supports: a tiny parser for TODO comments in Python files
+- Stop if satisfying the next idea would violate a listed constraint.
+
+## Final Judgment
+Proceed, but treat drift warnings as boundaries around the next coding step.

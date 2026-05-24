@@ -1,0 +1,35 @@
+## Objective
+the whole app to make it clean, robust, beautiful, and production ready
+
+## Constraints
+- Keep it simple and avoid changing behavior.
+
+## Current Scope
+- Primary work: the whole app to make it clean, robust, beautiful, and production ready
+- Refactor the whole app to make it clean, robust, beautiful, and production ready.
+- Maybe add a dashboard and API if useful.
+
+## Local Scope Guard
+- No explicit local boundary detected; touch only files required by the objective.
+
+## Drift Risks
+- Overbuilding: prompt mentions dashboard, beautiful, production. Keep this subordinate to the objective.
+- Broad refactor: prompt mentions refactor. Keep this subordinate to the objective.
+
+## Ambiguities
+- Ambiguous term in: Refactor the whole app to make it clean, robust, beautiful, and production ready.
+- Ambiguous term in: Maybe add a dashboard and API if useful.
+- Ambiguous term in: Keep it simple and avoid changing behavior.
+
+## Next Small Step
+Make the smallest inspectable change that proves: the whole app to make it clean, robust, beautiful, and production ready
+
+## Stop Conditions
+- Stop once the objective is demonstrably satisfied.
+- Stop before adding unrelated features, polish, frameworks, persistence, or service calls.
+- Stop if a required behavior or constraint cannot be inferred from the prompt.
+- Stop if work no longer directly supports: the whole app to make it clean, robust, beautiful, and production ready
+- Stop if satisfying the next idea would violate a listed constraint.
+
+## Final Judgment
+Proceed cautiously: narrow the implementation slice and resolve ambiguity before broad edits.

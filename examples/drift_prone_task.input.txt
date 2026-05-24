@@ -1,0 +1,1 @@
+Refactor the whole app to make it clean, robust, beautiful, and production ready. Maybe add a dashboard and API if useful. Keep it simple and avoid changing behavior.

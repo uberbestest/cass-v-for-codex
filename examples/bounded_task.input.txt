@@ -1,0 +1,1 @@
+Build a tiny parser for TODO comments in Python files. It must read one file path, print matching line numbers, and avoid external dependencies. Do not add a database, server, or UI. Include one basic test.
